@@ -1,0 +1,48 @@
+.layout-container {
+  position: relative;
+  min-height: 100vh;
+  z-index: 1;
+}
+
+.bg-shape {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: -1;
+  opacity: 0.5;
+}
+
+.bg-shape-1 {
+  top: -10%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  background: var(--neon-purple);
+}
+
+.bg-shape-2 {
+  bottom: -10%;
+  right: -5%;
+  width: 600px;
+  height: 600px;
+  background: var(--neon-cyan);
+  opacity: 0.3;
+}
+
+.bg-shape-3 {
+  top: 40%;
+  left: 30%;
+  width: 400px;
+  height: 400px;
+  background: var(--neon-magenta);
+  opacity: 0.2;
+  animation: pulse-glow 8s infinite alternate;
+}
+
+.main-content {
+  padding-top: 100px; /* Space for navbar */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 50px;
+  min-height: calc(100vh - 100px);
+}
